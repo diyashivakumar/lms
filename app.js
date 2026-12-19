@@ -604,7 +604,7 @@
         <header class="exam-topbar">
           <div class="exam-title-group">
             <button class="exam-back-btn" data-action="locked-back" title="Fullscreen exam active">${icon('arrowLeft', 16)}</button>
-            <span class="exam-name">CIE 3 L-V 19th DEC 2026</span>
+            <span class="exam-name">CCO CIE 3 A to K Sectio...</span>
           </div>
 
           <div class="exam-q-tabs">
